@@ -74,6 +74,12 @@ The paired intervals in `paired_policy_differences.csv` use differences between 
 
 Write-ups: [Averaging agents' confidence made the team less trustworthy](https://masmatixinnovations.co.uk/insights/agent-uncertainty-wire.html), [A one-number fix for overconfident agents worked, but barely](https://masmatixinnovations.co.uk/insights/confidence-inflation-calibration.html), [When AI agents fail together, more votes do not help](https://masmatixinnovations.co.uk/insights/correlated-errors-multi-agent-decisions.html), [Three local AI models mixed up left and right in Roman Urdu, and were sure they were right](https://masmatixinnovations.co.uk/insights/roman-urdu-left-right-confidence.html).
 
+![Accuracy by aggregation method](outputs/accuracy.svg)
+
+![Expected calibration error](outputs/ece.svg)
+
+![Reliability diagram, overconfident agents](outputs/agent_reliability_overconfident.svg)
+
 ## Reuse
 
 Code: MIT (`LICENSE`). Generated data and results: CC BY 4.0 (`DATA_LICENSE.txt`). DOI: [10.5281/zenodo.24228563](https://doi.org/10.5281/zenodo.24228563).
