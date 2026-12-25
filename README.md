@@ -1,6 +1,7 @@
 # Agent Uncertainty Wire: how AI agents report and combine confidence
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24228563.svg)](https://doi.org/10.5281/zenodo.24228563)
+[![tests](https://github.com/MHKhan50/agent-uncertainty-wire/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/agent-uncertainty-wire/actions/workflows/tests.yml)
 
 **Version:** 0.3.0 · **Author:** Muzammal Hussain · **Date:** 23 October 2026  
 **Runtime:** Python 3.9+; standard library only. The synthetic benchmark needs no internet or LLM; the real-model experiment needs Ollama.
