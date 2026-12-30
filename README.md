@@ -6,6 +6,14 @@
 **Version:** 0.3.0 · **Author:** Muzammal Hussain · **Date:** 23 October 2026  
 **Runtime:** Python 3.9+; standard library only. The synthetic benchmark needs no internet or LLM; the real-model experiment needs Ollama.
 
+## Easy start (no terminal needed)
+
+1. Download this repository (green **Code** button → **Download ZIP**) and unzip it, or clone it.
+2. On a Mac, double-click **`start.command`** (the first time, right-click → Open, because it was downloaded).
+   On Windows or Linux, run `python ui.py`.
+3. A page opens in your browser. Press **Run** to repeat the whole study; its tables and charts appear on the
+   page. It runs in a fresh copy, so the published `outputs/` are never changed.
+
 ## Research question
 
 In a controlled binary-decision task with heterogeneous agents, how do simple confidence aggregation rules compare with label-only voting, and how does a separate calibration split affect team-level probabilities when reported confidence is inflated?
