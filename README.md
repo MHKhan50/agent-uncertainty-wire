@@ -6,6 +6,29 @@
 **Version:** 0.3.0 · **Author:** Muzammal Hussain · **Date:** 23 October 2026  
 **Runtime:** Python 3.9+; standard library only. The synthetic benchmark needs no internet or LLM; the real-model experiment needs Ollama.
 
+## Using it between real agents
+
+`src/wire.py` and `wire_cli.py` apply the benchmark's two findings (inflated confidence, correlated errors) when
+agents actually exchange answers; the experiments and their results are unchanged.
+
+```bash
+python wire_cli.py calibrate history.csv          # agent,confidence,correct -> out/calibrators.json + dashboard
+python wire_cli.py combine claims.json --calibrators out/calibrators.json   # one answer, probability, decision
+python wire_cli.py schema                          # JSON Schema of the claim message
+```
+
+| Part | What it does |
+|---|---|
+| Claim message | agent, answer, stated and calibrated confidence, interval, evidence, basis; carried in MCP content or an A2A data part |
+| Calibration | Platt scaling on each agent's own history; left as stated when there are fewer than 10 past answers |
+| Interval | a Wilson interval from how many comparable past answers there are |
+| Combining | log-odds pooling where each extra agent counts 1/(1 + (n-1)·rho), rho measured from the agents' errors |
+| Decision | act, retry with a stronger model, or ask a person |
+| Sampled agreement | confidence from repeated sampling, an alternative to stated confidence |
+| Monitoring | calibration drift alerts, reliability chart, dashboard |
+
+Guides: [which method, when](docs/GUIDE.md) and [Roman Urdu](docs/urdu.md). A `Dockerfile` runs the commands.
+
 ## Easy start (no terminal needed)
 
 1. Download this repository (green **Code** button → **Download ZIP**) and unzip it, or clone it.
